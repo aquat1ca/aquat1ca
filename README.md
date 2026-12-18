@@ -9,7 +9,7 @@
 
 Confirmed or fixed by the maintainers, with no public advisory yet.
 
-| Project | Issue | Severity | Status |
-|---|---|---|---|
-| OpenResty (lua-nginx-module) | Worker crash (denial of service) | Not scored | Accepted, fixed in [e19743f](https://github.com/openresty/lua-nginx-module/commit/e19743f3e5) |
-| Pebble (pebble-spring) | Spring beans exposed to templates by default | High, CVSS 3.1 7.1 | Fixed in [PebbleTemplates/pebble#877](https://github.com/PebbleTemplates/pebble/pull/877) |
+| Project | Severity | Status |
+|---|---|---|
+| OpenResty (lua-nginx-module) | Not scored | Accepted, fixed in [e19743f](https://github.com/openresty/lua-nginx-module/commit/e19743f3e5) |
+| Pebble (pebble-spring) | High, CVSS 3.1 7.1 | Fixed in [PebbleTemplates/pebble#877](https://github.com/PebbleTemplates/pebble/pull/877) |
