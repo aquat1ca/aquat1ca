@@ -1,3 +1,5 @@
+Hi! I'm Kevin. I'm a student at The Overlake School in Redmond.
+
 ## Security research
 
 | CVE | Project | Severity | Advisory |
