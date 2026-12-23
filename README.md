@@ -19,7 +19,6 @@ Confirmed or fixed by the maintainers, with no public advisory yet.
 
 | Project | Severity | Status |
 |---|---|---|
-| OpenResty (lua-nginx-module) | Not scored | Accepted, fixed in [e19743f](https://github.com/openresty/lua-nginx-module/commit/e19743f3e5) |
 | Pebble (pebble-spring) | High, CVSS 3.1 7.1 | Fixed in [PebbleTemplates/pebble#877](https://github.com/PebbleTemplates/pebble/pull/877) |
 | Twig (twig/twig 4.0 pre-release) | Medium, CVSS 3.1 4.3 | Confirmed by Symfony Security, fixed in [twigphp/Twig#5108](https://github.com/twigphp/Twig/pull/5108) |
 
