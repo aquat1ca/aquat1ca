@@ -12,6 +12,8 @@ I'm a student at The Overlake School in Redmond. On Github, I doing security res
 | Pending | Falcon (protocol-http2, protocol-rack) | High, CVSS 3.1 7.5 | [GHSA-3832-4g79-vwff](https://github.com/socketry/falcon/security/advisories/GHSA-3832-4g79-vwff), fixed in [protocol-http2 0.30.0](https://github.com/socketry/protocol-http2/releases/tag/v0.30.0) and [protocol-rack 0.24.0](https://github.com/socketry/protocol-rack/releases/tag/v0.24.0) |
 | Pending | Falcon (protocol-hpack) | High, CVSS 3.1 7.5 | [GHSA-fg93-27vh-r8xj](https://github.com/socketry/falcon/security/advisories/GHSA-fg93-27vh-r8xj), fixed in [protocol-hpack 1.6.0](https://github.com/socketry/protocol-hpack/releases/tag/v1.6.0) |
 | Pending | keycloak-magic-link (Phase Two) | Medium, CVSS 3.1 6.8 | [GHSA-5cx2-qf67-pg8q](https://github.com/p2-inc/keycloak-magic-link/security/advisories/GHSA-5cx2-qf67-pg8q) |
+| Pending | Stencil (@stencil/core) | Medium, CVSS 3.1 6.1 | [GHSA-4vjv-mv2h-733q](https://github.com/stenciljs/core/security/advisories/GHSA-4vjv-mv2h-733q), fixed in [Stencil 4.45.8](https://github.com/stenciljs/core/releases/tag/v4.45.8) |
+| Pending | Stencil (@stencil/core) | Medium, CVSS 3.1 6.1 | [GHSA-jpc6-7gfm-ww5f](https://github.com/stenciljs/core/security/advisories/GHSA-jpc6-7gfm-ww5f), fixed in [Stencil 4.45.8](https://github.com/stenciljs/core/releases/tag/v4.45.8) |
 
 ### Not published
 
@@ -20,6 +22,7 @@ Confirmed or fixed by the maintainers, with no public advisory yet.
 | Project | Severity | Status |
 |---|---|---|
 | Pebble (pebble-spring) | High, CVSS 3.1 7.1 | Fixed in [PebbleTemplates/pebble#877](https://github.com/PebbleTemplates/pebble/pull/877) |
+| django-allauth | Medium, CVSS 3.1 6.8 | Fixed in [django-allauth 65.23.3](https://github.com/pennersr/django-allauth/blob/65.23.3/ChangeLog.rst) |
 | Twig (twig/twig 4.0 pre-release) | Medium, CVSS 3.1 4.3 | Confirmed by Symfony Security, fixed in [twigphp/Twig#5108](https://github.com/twigphp/Twig/pull/5108) |
 
 ...and a lot more on the way!
