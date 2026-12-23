@@ -22,7 +22,6 @@ Confirmed or fixed by the maintainers, with no public advisory yet.
 | Project | Severity | Status |
 |---|---|---|
 | Pebble (pebble-spring) | High, CVSS 3.1 7.1 | Fixed in [PebbleTemplates/pebble#877](https://github.com/PebbleTemplates/pebble/pull/877) |
-| django-allauth | Medium, CVSS 3.1 6.8 | Fixed in [django-allauth 65.23.3](https://github.com/pennersr/django-allauth/blob/65.23.3/ChangeLog.rst) |
 | Twig (twig/twig 4.0 pre-release) | Medium, CVSS 3.1 4.3 | Confirmed by Symfony Security, fixed in [twigphp/Twig#5108](https://github.com/twigphp/Twig/pull/5108) |
 
 ...and a lot more on the way!
