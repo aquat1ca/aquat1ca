@@ -1,6 +1,6 @@
 # Hi, I'm Kevin!
 
-I'm a student at The Overlake School in Redmond. On Github, I doing security research on open-source software, mostly web frameworks, language runtimes and server software. 
+I'm a student at The Overlake School. On Github and HackerOne (aquat1ca), I do security research on open-source software, mostly web frameworks, language runtimes and server software. 
 
 ## Security research
 
